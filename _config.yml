@@ -23,10 +23,10 @@ repository               : "smkuhl.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "allen_institute_for_immunology_logo.jpg"
+  avatar           : "AI_lens_teal.png"
   name             : "Sydney Kuhl"
   pronouns         : # example: "she/her"  
-  bio              : "Researcher at Allen Insititute for Immunology"
+  bio              : "Researcher at Allen Insititute, Immunology"
   location         : "Seattle, WA"
   employer         : "Allen Institute"
   uri              : # URL

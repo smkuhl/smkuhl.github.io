@@ -1,16 +1,11 @@
 ---
-title: "Generating a Multimodal AI Framework for High Resolution Analysis of
-scATAC-seq Data on Human Immunity"
-excerpt: "Presented talk and poster at *Research in Computational and Molecular Biology (RECOMB) 2025* <br/><img src='/images/recomb_cover_image.jpg' width='50%' style='margin-top: 20px;'/>"
-
+title: "High Resolution Single-Cell Epigenetic Atlas of Immune Cell Types Reveals Gene Regulatory Circuits in Healthy Humans"
+excerpt: "Presented poster at American Association of Immunologists (AAI) 2026 <br/><img src='/images/IRF5_coverage.png' width='50%' style='margin-top: 20px;'/>"
 collection: presentations
 ---
-Presented talk and poster at *Research in Computational and Molecular Biology (RECOMB) 2025*
 
+Presented poster at *American Association of Immunologists (AAI), 2026*
 
-[View my poster (PDF)](/images/RECOMB2025Poster.pdf)
+[View my poster (PDF)](/images/AAI_poster_2026.pdf)
 
-
-![Poster preview](/images/RECOMB2025Poster.jpg)
-
-
+![Poster preview](/images/AAI_poster_2026.pdf)

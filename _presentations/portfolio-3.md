@@ -1,11 +1,14 @@
 ---
-title: "High Resolution Single-Cell Epigenetic Atlas of Immune Cell Types Reveals Gene Regulatory Circuits in Healthy Humans"
-excerpt: "Presented poster at American Association of Immunologists (AAI) 2026 <br/><img src='/images/AAI_poster_2026.pdf' width='50%' style='margin-top: 20px;'/>"
+title: "Building AI Models for Embedding and Labeling scATAC-seq data from
+Human Peripheral Blood"
+excerpt: "Presented poster at *Allen Institute, Data-Driven Discovery: AI and Modeling in Biology Workshop 2024* <br/><img src='/images/d3_cover_image.jpg' width='50%' style='margin-top: 20px;'/>"
+
 collection: presentations
 ---
+Presented poster at *Allen Institute, Data-Driven Discovery: AI and Modeling in Biology Workshop 2024*
 
-Presented poster at *American Association of Immunologists (AAI), 2026*
 
-[View my poster (PDF)](/images/AAI_poster_2026.pdf)
+[View my poster (PDF)](/images/D3_Sept_Poster.pdf)
 
-![Poster preview](/images/IRF5_coverage.png)
+
+![Poster preview](/images/D3_Sept_Poster.jpg)

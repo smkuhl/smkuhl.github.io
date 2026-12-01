@@ -1,14 +1,16 @@
 ---
-title: "Building AI Models for Embedding and Labeling scATAC-seq data from
-Human Peripheral Blood"
-excerpt: "Presented poster at *Allen Institute, Data-Driven Discovery: AI and Modeling in Biology Workshop 2024* <br/><img src='/images/d3_cover_image.jpg' width='50%' style='margin-top: 20px;'/>"
+title: "Generating a Multimodal AI Framework for High Resolution Analysis of
+scATAC-seq Data on Human Immunity"
+excerpt: "Presented talk and poster at *Research in Computational and Molecular Biology (RECOMB) 2025* <br/><img src='/images/recomb_cover_image.jpg' width='50%' style='margin-top: 20px;'/>"
 
 collection: presentations
 ---
-Presented poster at *Allen Institute, Data-Driven Discovery: AI and Modeling in Biology Workshop 2024*
+Presented talk and poster at *Research in Computational and Molecular Biology (RECOMB) 2025*
 
 
-[View my poster (PDF)](/images/D3_Sept_Poster.pdf)
+[View my poster (PDF)](/images/RECOMB2025Poster.pdf)
 
 
-![Poster preview](/images/D3_Sept_Poster.jpg)
+![Poster preview](/images/RECOMB2025Poster.jpg)
+
+
