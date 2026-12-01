@@ -17,8 +17,8 @@ main:
   - title: "Presentations"
     url: /presentations/
 
-  - title: "Projects"
-    url: /projects/    
+  # - title: "Projects"
+  #   url: /projects/    
     
   # - title: "For Fun"
   #   url: /forfun/
